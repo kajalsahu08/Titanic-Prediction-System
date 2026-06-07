@@ -1,0 +1,23 @@
+<html>
+<body>
+
+<h2>Titanic Prediction System</h2>
+
+<form action="/predict" method="post">
+
+<input type="number" name="pclass" placeholder="Class"><br><br>
+
+<input type="number" name="sex" placeholder="Male=0 Female=1"><br><br>
+
+<input type="number" step="any" name="age" placeholder="Age"><br><br>
+
+<input type="number" step="any" name="fare" placeholder="Fare"><br><br>
+
+<button type="submit">Predict</button>
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
